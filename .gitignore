@@ -1,0 +1,15 @@
+# Ignore environment variables containing secrets/API keys
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Local environments
+venv/
+.venv/
+env/
+.env/
+
+# OS files
+.DS_Store
